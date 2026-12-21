@@ -1,6 +1,6 @@
 # PropertyHub – Real Estate Listing Portal (Frontend Starter)
 
-A responsive React + Vite frontend prototype for a real estate listing portal.
+Property Hub is a modern real estate website that allows users to explore, search, and discover properties with ease. This repository contains a responsive React + Vite frontend prototype for a real estate listing portal.
 
 ## Features included
 - Responsive landing page and property cards
